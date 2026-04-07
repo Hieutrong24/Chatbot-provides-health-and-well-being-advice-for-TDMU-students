@@ -1,0 +1,4 @@
+rules:
+  high: escalate_immediately
+  medium: offer_human_support
+  low: provide_self_help_resources

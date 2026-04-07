@@ -1,0 +1,11 @@
+import 'dart:async';
+
+class Debounce {
+  Debounce(this.duration);
+  final Duration duration;
+  Timer? _timer;
+  void call(void Function() action) {
+    _timer?.cancel();
+    _timer = Timer(duration, action);
+  }
+}

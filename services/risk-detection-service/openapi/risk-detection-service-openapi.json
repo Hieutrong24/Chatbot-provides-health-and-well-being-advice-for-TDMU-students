@@ -1,0 +1,13 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Risk Detection Service",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/v1/health": {"get": {"summary": "Health"}},
+    "/api/v1/screening": {"post": {"summary": "Screening"}},
+    "/api/v1/incidents/{incident_id}": {"get": {"summary": "Get Incident"}},
+    "/api/v1/escalation": {"post": {"summary": "Escalation"}}
+  }
+}

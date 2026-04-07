@@ -1,0 +1,27 @@
+{
+  "input_path": "D:\\WorkSpace\\UngDungDiDong\\tdmu-health-platform\\data\\filejson",
+  "json_files_found": 31,
+  "docs_kept": 30,
+  "docs_excluded": 1,
+  "rag_documents": 30,
+  "rag_chunks": 239,
+  "finetune_pairs": 107,
+  "finetune_chat": 107,
+  "excluded_docs_written": 1,
+  "topic_counts_kept": {
+    "stress_anxiety": 13,
+    "depression_mood": 3,
+    "adolescent_youth": 3,
+    "exercise_physical_activity": 3,
+    "sleep": 1,
+    "neurodevelopment_other": 3,
+    "suicide_crisis": 3,
+    "psychotherapy_help": 1
+  },
+  "notes": [
+    "Fine-tuning data is heuristic, derived from section questions/headings and following text.",
+    "Review finetune_chat.jsonl manually before use in production fine-tuning.",
+    "RAG outputs are safer to use directly after spot-checking chunk quality.",
+    "Local crisis contacts for Vietnam/TDMU should be added separately before deployment."
+  ]
+}

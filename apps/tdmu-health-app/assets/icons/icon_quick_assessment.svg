@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="16" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E7F0FF"/>
+      <stop offset="1" stop-color="#B8D4FF"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="40" y1="34" x2="88" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4A8FF5"/>
+      <stop offset="1" stop-color="#2B65C8"/>
+    </linearGradient>
+    <filter id="shadow" x="8" y="10" width="112" height="112" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#78A4E8" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="20" y="16" width="88" height="88" rx="24" fill="url(#bg)"/>
+    <rect x="21" y="17" width="86" height="86" rx="23" stroke="white" stroke-opacity="0.78" stroke-width="2"/>
+  </g>
+  <rect x="44" y="38" width="40" height="52" rx="8" fill="white" fill-opacity="0.22"/>
+  <rect x="45" y="40" width="38" height="49" rx="8" stroke="url(#ink)" stroke-width="4.6"/>
+  <path d="M55 38.5C55 35.46 57.46 33 60.5 33H67.5C70.54 33 73 35.46 73 38.5V42H55V38.5Z" fill="white" fill-opacity="0.32"/>
+  <path d="M55 38.5C55 35.46 57.46 33 60.5 33H67.5C70.54 33 73 35.46 73 38.5V42H55V38.5Z" stroke="url(#ink)" stroke-width="4.6" stroke-linejoin="round"/>
+  <path d="M55 53H73" stroke="url(#ink)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M55 62.5H73" stroke="url(#ink)" stroke-width="4" stroke-linecap="round" opacity="0.86"/>
+  <path d="M55 72H66" stroke="url(#ink)" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+  <path d="M72.5 73.2L75.2 76L80.5 69.5" stroke="url(#ink)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

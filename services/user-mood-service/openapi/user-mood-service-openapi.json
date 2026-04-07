@@ -1,0 +1,44 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "User & Mood Service",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/v1/health": {
+      "get": {
+        "summary": "Health Check"
+      }
+    },
+    "/api/v1/consent": {
+      "post": {
+        "summary": "Create Consent"
+      }
+    },
+    "/api/v1/profiles": {
+      "post": {
+        "summary": "Create Profile"
+      }
+    },
+    "/api/v1/mood-logs": {
+      "post": {
+        "summary": "Create Mood Log"
+      }
+    },
+    "/api/v1/wellbeing/{pseudonym_id}": {
+      "get": {
+        "summary": "Get Wellbeing"
+      }
+    },
+    "/api/v1/preferences": {
+      "put": {
+        "summary": "Upsert Preference"
+      }
+    },
+    "/api/v1/anonymization": {
+      "post": {
+        "summary": "Anonymize Session Payload"
+      }
+    }
+  }
+}

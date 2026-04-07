@@ -1,0 +1,39 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "TDMU Auth Service",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/v1/health": {
+      "get": {
+        "summary": "Healthcheck"
+      }
+    },
+    "/api/v1/auth/register": {
+      "post": {
+        "summary": "Register"
+      }
+    },
+    "/api/v1/auth/login": {
+      "post": {
+        "summary": "Login"
+      }
+    },
+    "/api/v1/auth/refresh": {
+      "post": {
+        "summary": "Refresh token"
+      }
+    },
+    "/api/v1/auth/logout": {
+      "post": {
+        "summary": "Logout"
+      }
+    },
+    "/api/v1/auth/me": {
+      "get": {
+        "summary": "Current user"
+      }
+    }
+  }
+}

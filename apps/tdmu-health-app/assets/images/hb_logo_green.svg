@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">HB logo - cánh chim, con đường và ánh mặt trời</title>
+  <desc id="desc">Logo monogram HB tông xanh với cánh chim bên trái, con đường hội tụ vào trung tâm và ánh mặt trời hòa vào phần trên của chữ B.</desc>
+  <defs>
+    <linearGradient id="wingGrad" x1="120" y1="180" x2="360" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#72E0C8"/>
+      <stop offset="55%" stop-color="#1FAF9B"/>
+      <stop offset="100%" stop-color="#0C7E74"/>
+    </linearGradient>
+
+    <linearGradient id="monoGrad" x1="420" y1="160" x2="840" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0AA37F"/>
+      <stop offset="45%" stop-color="#0A8E72"/>
+      <stop offset="100%" stop-color="#0B5F66"/>
+    </linearGradient>
+
+    <linearGradient id="roadGrad" x1="250" y1="620" x2="540" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A5B74"/>
+      <stop offset="55%" stop-color="#0E7F72"/>
+      <stop offset="100%" stop-color="#39C48E"/>
+    </linearGradient>
+
+    <radialGradient id="sunGrad" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#F2FFD3"/>
+      <stop offset="65%" stop-color="#B9F5A7"/>
+      <stop offset="100%" stop-color="#6AD79B"/>
+    </radialGradient>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Sun -->
+  <circle cx="598" cy="208" r="64" fill="url(#sunGrad)" opacity="0.95" filter="url(#softGlow)"/>
+  <g stroke="#9CEEB2" stroke-width="10" stroke-linecap="round" opacity="0.8">
+    <path d="M598 104v24"/>
+    <path d="M659 129l-16 18"/>
+    <path d="M686 192h-23"/>
+    <path d="M538 129l16 18"/>
+    <path d="M510 192h24"/>
+  </g>
+
+  <!-- Left H stem -->
+  <path d="M250 238 L250 560" stroke="url(#wingGrad)" stroke-width="76" stroke-linecap="round"/>
+
+  <!-- Bird wing -->
+  <g fill="none" stroke="url(#wingGrad)" stroke-linecap="round">
+    <path d="M240 262 C196 192 160 164 108 152 C156 224 205 261 304 282" stroke-width="38"/>
+    <path d="M238 312 C182 258 136 240 88 236 C145 304 204 334 306 346" stroke-width="30" opacity="0.95"/>
+    <path d="M242 368 C194 342 144 336 104 344 C158 394 224 415 312 422" stroke-width="24" opacity="0.9"/>
+  </g>
+
+  <!-- Shared B stem -->
+  <path d="M520 186 L520 586" stroke="url(#monoGrad)" stroke-width="88" stroke-linecap="round"/>
+
+  <!-- B bowls -->
+  <g fill="none" stroke="url(#monoGrad)" stroke-width="88" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M522 214 C720 214 790 280 790 352 C790 425 710 452 522 452"/>
+    <path d="M522 452 C748 452 816 514 816 590 C816 664 716 678 522 642"/>
+  </g>
+
+  <!-- Road crossing into the monogram -->
+  <path d="M276 562
+           C330 522 379 483 427 436
+           C464 400 490 375 520 356"
+        fill="none"
+        stroke="url(#roadGrad)"
+        stroke-width="94"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Road center line -->
+  <path d="M312 546
+           C362 508 403 472 444 431
+           C473 402 494 382 514 366"
+        fill="none"
+        stroke="#DFF8EA"
+        stroke-width="10"
+        stroke-linecap="round"
+        stroke-dasharray="14 18"
+        opacity="0.95"/>
+
+  <!-- Inner highlight to sharpen the HB silhouette -->
+  <g fill="none" stroke="#8DE3C1" stroke-linecap="round" opacity="0.65">
+    <path d="M520 196 L520 578" stroke-width="12"/>
+    <path d="M536 232 C688 232 744 282 744 344" stroke-width="12"/>
+    <path d="M536 470 C706 470 760 517 760 575" stroke-width="12"/>
+  </g>
+</svg>
